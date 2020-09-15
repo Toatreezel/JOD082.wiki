@@ -1,0 +1,1 @@
+O jogo é do gênero beat em up, sobre 4 amigos lutadores que pretendem ir do México aos Estados Unidos, e acabamo entrando em vários furdúncios pelo caminho
